@@ -687,6 +687,59 @@
         "sci-fi-dark-humor"
       ],
       "date": "2026-11-22"
+    },
+    {
+      "title": "Cunk on Cinema — New on Netflix (6 short eps)",
+      "rating": 4,
+      "tags": "dry-british-humor, mockumentary, charlie-brooker-produced, 30-min, binge-ready",
+      "tags_array": [
+        "dry-british-humor",
+        "mockumentary",
+        "charlie-brooker-produced",
+        "30-min",
+        "binge-ready"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "title": "Save Yourselves! — On Netflix",
+      "rating": 3.5,
+      "tags": "alien-invasion, dry-comedy, two-hander, movie-night, indie",
+      "tags_array": [
+        "alien-invasion",
+        "dry-comedy",
+        "two-hander",
+        "movie-night",
+        "indie"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "title": "Russian Doll S1–S2 — On Netflix",
+      "rating": 4,
+      "tags": "natasha-lyonne, time-loop, dark-humor, lgbtq, 30-min, catalog",
+      "tags_array": [
+        "natasha-lyonne",
+        "time-loop",
+        "dark-humor",
+        "lgbtq",
+        "30-min",
+        "catalog"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "title": "Frieren S1–S2 — Both Seasons on Crunchyroll",
+      "rating": 4,
+      "tags": "elf-mage, after-the-quest, world-building, binge-ready, catalog",
+      "tags_array": [
+        "elf-mage",
+        "after-the-quest",
+        "world-building",
+        "binge-ready",
+        "catalog"
+      ],
+      "date": "2026-11-25"
     }
   ],
   "known_favorites": [
@@ -708,5 +761,5 @@
     "Fast X",
     "Die Hard"
   ],
-  "synced_at": "2026-11-22T23:07:59Z"
+  "synced_at": "2026-12-14T01:17:20Z"
 }
