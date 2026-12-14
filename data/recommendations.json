@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:21:51Z",
+  "generated_at": "2026-12-14T01:59:03Z",
   "week_label": "Dec 14 – 20, 2026",
   "source": "Dec 13, 2026 · US subscriptions and episodes checked with JustWatch. Dates on older films refer to catalog listings. Review counts from Rotten Tomatoes. Sources are included with each pick.",
   "hero": {
@@ -29,6 +29,30 @@
     ]
   },
   "new_this_week": [
+    {
+      "title": "On the Fort Day of Christmas: A Bob’s Burgers Holiday Short",
+      "platform": "Disney+ (Hulu hub)",
+      "date": "Hulu premiere · Dec 7",
+      "format": "movie · animated short",
+      "runtime": "8 min",
+      "match": "strong",
+      "genres": [
+        "comedy",
+        "animation"
+      ],
+      "tags": [
+        "adult-animation",
+        "holiday",
+        "belchers"
+      ],
+      "about": "A record-breaking Christmas Eve snowstorm gives the Belcher kids one goal: a record-breaking snow fort.",
+      "why": "You’re five episodes into season 3 and rating Bob’s Burgers four stars. This new short runs eight minutes, so it fits in front of whatever else you watch tonight.",
+      "sources": [
+        "https://www.justwatch.com/us/movie/on-the-fort-day-of-christmas-a-bobs-burgers-holiday-short",
+        "https://www.hulu.com/movie/7b83587a-5b8c-449a-8807-1d61b11747dc",
+        "https://awn.com/news/bobs-burgers-short-fort-day-christmas-coming-hulu"
+      ]
+    },
     {
       "title": "Overgeared S1",
       "platform": "Crunchyroll",
@@ -165,7 +189,7 @@
         "haunted-house"
       ],
       "about": "In wartime Tehran, a mother and daughter begin to suspect that something came into their apartment building with an unexploded missile.",
-      "why": "The building gets emptier as the threat closes in. A compact supernatural mystery for a night when you want real scares.",
+      "why": "The building gets emptier as the threat closes in. A compact supernatural mystery for a night when you want real scares. It leaves Netflix on Jan 6.",
       "sources": [
         "https://www.justwatch.com/us/movie/under-the-shadow-2016",
         "https://www.rottentomatoes.com/m/under_the_shadow"
@@ -235,7 +259,7 @@
         "shirley-maclaine"
       ],
       "about": "A thief hires a dancer for an elaborate heist because she looks uncannily like a wealthy man’s late wife.",
-      "why": "Michael Caine has planned every detail, including how Shirley MacLaine ought to behave. Watch what happens when she gets a say.",
+      "why": "Michael Caine has planned every detail, including how Shirley MacLaine ought to behave. Watch what happens when she gets a say. It leaves Prime on Jan 1.",
       "sources": [
         "https://www.justwatch.com/us/movie/gambit"
       ]
@@ -831,7 +855,7 @@
         "small-town"
       ],
       "about": "A Utah deputy tries to explain why grisly deaths keep coinciding with the full moon.",
-      "why": "The deputy’s insistence on a rational answer gets funnier as he loses his grip.",
+      "why": "The deputy’s insistence on a rational answer gets funnier as he loses his grip. It leaves Prime on Jan 1.",
       "sources": [
         "https://www.justwatch.com/us/movie/the-wolf-of-snow-hollow"
       ],
@@ -1985,6 +2009,29 @@
         "https://www.rottentomatoes.com/tv/black_doves/s02"
       ],
       "bench": true
+    },
+    {
+      "title": "Eastbound & Down S1",
+      "platform": "Netflix",
+      "date": "Catalog · 2009",
+      "format": "series",
+      "runtime": "6 × ~28 min",
+      "match": "try",
+      "genres": [
+        "comedy"
+      ],
+      "tags": [
+        "dark-humor",
+        "danny-mcbride",
+        "30-min"
+      ],
+      "about": "A burned-out former major league pitcher moves back to his hometown and takes a job teaching gym at his old middle school.",
+      "why": "Kenny Powers believes his comeback is days away, and the people around him can’t bring themselves to disagree. The humor is cruder than your usual picks, but the first season is only six half-hour episodes.",
+      "sources": [
+        "https://www.justwatch.com/us/tv-show/eastbound-and-down/season-1",
+        "https://www.rottentomatoes.com/tv/eastbound_and_down"
+      ],
+      "bench": true
     }
   ],
   "upcoming_alerts": [
@@ -1997,6 +2044,17 @@
         "https://about.netflix.com/en/news/quiztopia-premieres-december-17-teaser-trailer-cast-unveiled",
         "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
         "https://www.justwatch.com/us/tv-show/quiztopia/season-1"
+      ]
+    },
+    {
+      "title": "Living the Dream",
+      "platform": "Netflix",
+      "date": "Fri Dec 18, 2026",
+      "note": "Two friends from London are stuck on the social media team of a save-the-planet food company. An eight-episode adult animated workplace comedy from the creator of Apple & Onion.",
+      "sources": [
+        "https://www.chortle.co.uk/video/2026/11/19/62094/trailer_for_netflix_animated_comedy_living_the_dream",
+        "https://whats-on-netflix.com/news/living-the-dream-netflix-trailer-release-date-first-looks",
+        "https://www.justwatch.com/us/tv-show/living-the-dream-2026/season-1"
       ]
     },
     {
@@ -2014,11 +2072,12 @@
       "title": "The Further Mis-Adventures of Cliff Booth",
       "platform": "Netflix",
       "date": "Wed Dec 23, 2026",
-      "note": "Brad Pitt returns to 1970s Hollywood as the stuntman who gets called in for difficult favors. David Fincher directs.",
+      "note": "Brad Pitt returns to 1970s Hollywood as the stuntman who gets called in for difficult favors. David Fincher directs. Once Upon a Time in... Hollywood is on Netflix now and is listed as leaving the same day.",
       "sources": [
         "https://www.netflix.com/tudum/articles/david-fincher-new-film-release-date",
         "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
-        "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth"
+        "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth",
+        "https://www.justwatch.com/us/movie/once-upon-a-time-in-hollywood"
       ]
     },
     {
