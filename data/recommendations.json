@@ -1,40 +1,66 @@
 {
-  "generated_at": "2026-12-14T01:59:03Z",
+  "generated_at": "2026-12-16T15:57:34Z",
   "week_label": "Dec 14 – 20, 2026",
-  "source": "Dec 13, 2026 · US subscriptions and episodes checked with JustWatch. Dates on older films refer to catalog listings. Review counts from Rotten Tomatoes. Sources are included with each pick.",
+  "source": "Dec 16, 2026 · US subscriptions and episodes checked against JustWatch, platform press calendars, Rotten Tomatoes and official Netflix/Apple/Prime pages. Sources are included with each pick.",
   "hero": {
-    "title": "Fool Night S1",
+    "title": "Ray Gunn",
     "platform": "Netflix",
-    "date": "Full season · Nov 26, 2026",
-    "format": "anime",
-    "runtime": "12 × ~26 min",
+    "date": "Streaming premiere · Fri Dec 18, 2026",
+    "format": "movie · animated",
+    "runtime": "~115 min",
     "match": "strong",
     "genres": [
       "sci-fi",
-      "mystery",
-      "thriller",
-      "drama"
+      "animation",
+      "noir",
+      "thriller"
     ],
     "tags": [
+      "brad-bird",
       "world-building",
-      "manga-adaptation",
-      "dystopia"
+      "retro-futurism"
     ],
-    "about": "With sunlight gone, humanity gets its oxygen by turning people into plants. Toshiro can barely afford his mother’s medicine when he decides to take the deal.",
-    "why": "You gave Pluribus and Silo five stars each. Here’s another society built around one unsettling bargain. Two episodes take about 50 minutes, and the whole season is ready.",
+    "about": "In a retro-futurist city, a down-on-his-luck private eye takes a case that pulls him into a conspiracy bigger than his usual beat. Voices by Sam Rockwell and Scarlett Johansson.",
+    "why": "Brad Bird's first new film in nine years, with the hand-drawn world-building you liked in Foundation and Pluribus set loose on a noir detective story. Rotten Tomatoes has it at 90% from 134 critics and 96% from the audience, so the reviews caught up with the pitch. Two hours, lands on Netflix Friday.",
     "sources": [
-      "https://www.justwatch.com/us/tv-show/fool-night/season-1",
-      "https://www.netflix.com/title/81991076",
-      "https://about.netflix.com/en/news/for-how-much-would-you-become-a-flower-a-netflix-series-fool-night-main-trailer-key-art-debut"
+      "https://www.rottentomatoes.com/m/ray_gunn",
+      "https://www.netflix.com/tudum/articles/ray-gunn-first-look",
+      "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
+      "https://en.wikipedia.org/wiki/Ray_Gunn"
     ]
   },
   "new_this_week": [
     {
-      "title": "On the Fort Day of Christmas: A Bob’s Burgers Holiday Short",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Hulu premiere · Dec 7",
-      "format": "movie · animated short",
-      "runtime": "8 min",
+      "title": "Quiztopia S1",
+      "platform": "Netflix",
+      "date": "Full season · Thu Dec 17",
+      "format": "series · live-action",
+      "runtime": "~8 episodes",
+      "match": "strong",
+      "genres": [
+        "sci-fi",
+        "thriller",
+        "mystery"
+      ],
+      "tags": [
+        "dystopia",
+        "manga-adaptation",
+        "japan"
+      ],
+      "about": "In a parallel Japan, a quiz show decides who gets ahead and who gets sent to forced labor. A reluctant contestant has to win his way back to his old life.",
+      "why": "A manga adaptation with a single clean rule that keeps generating twists — the same build you liked in Fool Night and Pluribus. Japanese with subs or dub.",
+      "sources": [
+        "https://about.netflix.com/news/quiztopia-premieres-december-17-teaser-trailer-cast-unveiled",
+        "https://www.whats-on-netflix.com/news/netflix-sets-december-2026-release-date-quiztopia/",
+        "https://www.justwatch.com/us/tv-show/quiztopia"
+      ]
+    },
+    {
+      "title": "Living The Dream S1",
+      "platform": "Netflix",
+      "date": "Full season · Fri Dec 18",
+      "format": "series · adult animation",
+      "runtime": "30-min episodes",
       "match": "strong",
       "genres": [
         "comedy",
@@ -42,47 +68,266 @@
       ],
       "tags": [
         "adult-animation",
-        "holiday",
-        "belchers"
+        "workplace",
+        "british"
       ],
-      "about": "A record-breaking Christmas Eve snowstorm gives the Belcher kids one goal: a record-breaking snow fort.",
-      "why": "You’re five episodes into season 3 and rating Bob’s Burgers four stars. This new short runs eight minutes, so it fits in front of whatever else you watch tonight.",
+      "about": "Two broke best friends scrape by at a chaotic eco-food company. From the creator of Apple & Onion, produced by Hanna-Barbera Studios Europe.",
+      "why": "Adult animation with British sensibility and 30-minute episodes — right in the Solar Opposites / Bob's Burgers lane. Lands Friday.",
       "sources": [
-        "https://www.justwatch.com/us/movie/on-the-fort-day-of-christmas-a-bobs-burgers-holiday-short",
-        "https://www.hulu.com/movie/7b83587a-5b8c-449a-8807-1d61b11747dc",
-        "https://awn.com/news/bobs-burgers-short-fort-day-christmas-coming-hulu"
+        "https://otakukart.com/netflix-releases-first-trailer-for-living-the-dream-george-gendis-adult-animated-workplace-comedy-premiering-december-18/",
+        "https://www.chortle.co.uk/video/2026/11/19/62094/trailer_for_netflix_animated_comedy_living_the_dream",
+        "https://www.whats-on-netflix.com/news/living-the-dream-netflix-trailer-release-date-first-looks/"
       ]
     },
     {
-      "title": "Overgeared S1",
-      "platform": "Crunchyroll",
-      "date": "Season complete · Dec 13",
-      "format": "anime",
-      "runtime": "12 × ~24 min",
-      "match": "strong",
+      "title": "Hide and See! (limited)",
+      "platform": "Netflix",
+      "date": "Full season · Thu Dec 17",
+      "format": "series · limited",
+      "runtime": "~8 episodes",
+      "match": "try",
       "genres": [
-        "fantasy",
-        "comedy",
-        "sci-fi"
+        "mystery",
+        "thriller",
+        "drama"
       ],
       "tags": [
-        "virtual-reality",
-        "underdog",
-        "crafting"
+        "novel-adaptation",
+        "turkish",
+        "whodunit"
       ],
-      "about": "Grid finally lands a legendary class in his favorite game. It costs him his levels and turns him into a blacksmith.",
-      "why": "A nice reversal of One Punch Man. Half the fun is working out how a guy with a hammer can beat players with much better stats.",
+      "about": "A journalist returning to her small hometown reopens an old murder investigation that still has friends close to it. Adapted from Hikmet Hükümenoğlu's novel.",
+      "why": "A novel-adaptation whodunit with a limited-series run — closer to Slow Horses's pace than a sprawling drama. Flagged as 'try' because tone reads moodier than your usual.",
       "sources": [
-        "https://www.justwatch.com/us/tv-show/overgeared/season-1",
-        "https://www.crunchyroll.com/watch/GE00384239JAJP/satisfy"
+        "https://leisurebyte.com/everything-to-know-about-hide-and-see/",
+        "https://www.justwatch.com/ca/tv-show/hide-and-see",
+        "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-december-14-to-20-2026/"
       ]
     },
     {
-      "title": "Only Murders in the Building S6 — Through episode 2",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Season premiere · Dec 8",
+      "title": "Permafrost",
+      "platform": "Netflix",
+      "date": "Film premiere · Thu Dec 10",
+      "format": "movie",
+      "runtime": "~100 min",
+      "match": "try",
+      "genres": [
+        "comedy",
+        "action"
+      ],
+      "tags": [
+        "buddy-cop",
+        "swedish",
+        "nobel-week"
+      ],
+      "about": "A Swedish buddy-cop romp set during Nobel week in Stockholm. Two mismatched officers try to keep the world's most important ceremony from going off the rails.",
+      "why": "Lighter-weight action comedy for a night you want plot moving without working for it. Reviews are mixed, so flagged 'try'.",
+      "sources": [
+        "https://www.whats-on-netflix.com/what-to-watch/permafrost-netflix-movie-review/",
+        "https://www.rottentomatoes.com/m/permafrost_2026",
+        "https://leisurebyte.com/everything-to-know-about-permafrost-swedish/"
+      ]
+    },
+    {
+      "title": "Nocturne S1 — through Ep 8",
+      "platform": "Apple TV+",
+      "date": "Latest episode · Thu Dec 11",
       "format": "series",
-      "runtime": "2 × ~37 min",
+      "runtime": "~55 min episodes (finale Dec 25)",
+      "match": "strong",
+      "genres": [
+        "thriller",
+        "crime",
+        "mystery"
+      ],
+      "tags": [
+        "serial-killer",
+        "slow-burn",
+        "performance-piece"
+      ],
+      "about": "Liev Schreiber plays a homicide detective trying to solve a killing while the suspect — played by Stephen Graham — remains behind bars.",
+      "why": "The acting trio of Schreiber, Zazie Beetz and Stephen Graham does most of the lifting, and reviewers lean on 'elevated genre' rather than 'twisty'. Two episodes left before the Dec 25 finale.",
+      "sources": [
+        "https://www.rottentomatoes.com/tv/nocturne",
+        "https://digitaltrends.com/movies/nocturne-review-a-killer-behind-bars-and-a-mystery-that-refuses-to-stay-there",
+        "https://www.justwatch.com/us/tv-series/nocturne"
+      ]
+    },
+    {
+      "title": "Bad Monkey S2 — through Ep 3",
+      "platform": "Apple TV+",
+      "date": "Latest episode · Wed Dec 16",
+      "format": "series",
+      "runtime": "~45 min episodes",
+      "match": "strong",
+      "genres": [
+        "comedy",
+        "crime",
+        "mystery"
+      ],
+      "tags": [
+        "florida-noir",
+        "quirky",
+        "vince-vaughn"
+      ],
+      "about": "Vince Vaughn's demoted detective is back working low-rent cases in the Florida Keys. Adapted from Carl Hiaasen's novels, so new absurdity each week.",
+      "why": "Hiaasen-flavored quirkiness with the wit-and-banter rhythm you rate high. Three episodes in, nine to go.",
+      "sources": [
+        "https://www.justwatch.com/us/tv-show/bad-monkey/season-2",
+        "https://www.yahoo.com/entertainment/tv/articles/5-best-apple-tv-series-113019516.html"
+      ]
+    },
+    {
+      "title": "Where's Wanda? S2",
+      "platform": "Apple TV+",
+      "date": "Season complete · Wed Dec 9",
+      "format": "series",
+      "runtime": "8 × ~45 min",
+      "match": "strong",
+      "genres": [
+        "comedy",
+        "drama",
+        "mystery"
+      ],
+      "tags": [
+        "dark-humor",
+        "german",
+        "whodunit"
+      ],
+      "about": "Wanda has reappeared and is now accused of a murder. Her parents keep trying to clear her name while hiding what they did last season.",
+      "why": "Dark-humor mystery with Fleabag-ish narration. All eight new episodes are up, so you can pace it yourself.",
+      "sources": [
+        "https://www.apple.com/tv-pr/originals/wheres-wanda/",
+        "https://www.rottentomatoes.com/tv/wheres_wanda/s02",
+        "https://9to5mac.com/2026/10/20/dark-comedy-wheres-wanda-season-2-premieres-on-apple-tv/"
+      ]
+    },
+    {
+      "title": "12 12 12 — through Ep 7",
+      "platform": "Apple TV+",
+      "date": "Latest episode · Fri Dec 18 (finale Dec 25)",
+      "format": "series",
+      "runtime": "~50 min episodes",
+      "match": "try",
+      "genres": [
+        "thriller",
+        "action",
+        "crime"
+      ],
+      "tags": [
+        "heist",
+        "cat-and-mouse",
+        "ensemble"
+      ],
+      "about": "Anthony Mackie's FBI agent hunts Jamie Dornan's master thief across a string of audacious jobs set around holiday dates.",
+      "why": "Big, slick heist procedural — closer to Slow Horses's spy-vs-spy energy than a character piece. Penultimate episode this week.",
+      "sources": [
+        "https://www.yahoo.com/entertainment/tv/articles/5-best-apple-tv-series-113019516.html",
+        "https://www.justwatch.com/us/tv-show/12-12-12"
+      ]
+    },
+    {
+      "title": "The Devil's Hour S3",
+      "platform": "Amazon Prime Video",
+      "date": "Season complete · Thu Dec 4",
+      "format": "series",
+      "runtime": "6 × ~55 min",
+      "match": "strong",
+      "genres": [
+        "sci-fi",
+        "thriller",
+        "mystery"
+      ],
+      "tags": [
+        "time-loops",
+        "british",
+        "final-season"
+      ],
+      "about": "The final season of the British sci-fi thriller where a woman wakes every night at 3:33 and tries to piece together why. Peter Capaldi and Jessica Raine return to close the loop.",
+      "why": "British sci-fi thriller with time-loop plotting and payoff — the plot-twists-that-pay-off signal is the whole show. All six episodes are up.",
+      "sources": [
+        "https://www.rottentomatoes.com/tv/the_devils_hour/s03",
+        "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/360196-the-devil-s-hour-season-3-arrives-today-on-prime-video",
+        "https://blog.reelgood.com/how-to-watch-the-devils-hour-season-3-on-prime-video-full-guide"
+      ]
+    },
+    {
+      "title": "Lee Cronin's The Mummy (2026)",
+      "platform": "Amazon Prime Video",
+      "date": "Streaming premiere · Mon Dec 7",
+      "format": "movie",
+      "runtime": "~128 min",
+      "match": "try",
+      "genres": [
+        "horror",
+        "supernatural"
+      ],
+      "tags": [
+        "gory",
+        "body-horror",
+        "franchise-reboot"
+      ],
+      "about": "Lee Cronin's take on the classic monster franchise, featuring Jack Reynor and Laia Costa. More possession-horror than adventure-pulp.",
+      "why": "Cronin made Evil Dead Rise, so expect style and gore over mythology. Reviews are split — most critics liked the look, fewer liked the length.",
+      "sources": [
+        "https://www.primevideo.com/-/es/detail/0MSZUQC9PI1F0IRPDTFK1Z65IR",
+        "https://www.rogerebert.com/reviews/lee-cronins-the-mummy-movie-review-2026",
+        "https://au.variety.com/2026/film/reviews/lee-cronins-the-mummy-review-35508/"
+      ]
+    },
+    {
+      "title": "Sacred Jewel",
+      "platform": "Amazon Prime Video",
+      "date": "Season premiere · Fri Dec 5",
+      "format": "series · k-drama",
+      "runtime": "~16 episodes",
+      "match": "try",
+      "genres": [
+        "fantasy",
+        "action",
+        "historical"
+      ],
+      "tags": [
+        "korean",
+        "mythology",
+        "world-building"
+      ],
+      "about": "In 1258 Goryeo, warrior Baek Gyul leads a team to recover a sacred relic meant to protect the kingdom from the Mongols.",
+      "why": "Korean historical fantasy with mythology themes — adjacent to Demon Slayer's world-building energy if you want something live-action with subs.",
+      "sources": [
+        "https://www.tomsguide.com/entertainment/prime-video/new-on-prime-video-in-december-2026-all-the-new-movies-and-shows-to-stream-this-month",
+        "https://discussingfilm.net/2026/12/07/new-on-prime-video-december-2026/"
+      ]
+    },
+    {
+      "title": "The Man with the Bag (2026)",
+      "platform": "Amazon Prime Video",
+      "date": "Film premiere · Tue Dec 2",
+      "format": "movie",
+      "runtime": "~110 min",
+      "match": "try",
+      "genres": [
+        "comedy",
+        "action"
+      ],
+      "tags": [
+        "christmas",
+        "heist",
+        "alan-ritchson"
+      ],
+      "about": "A thief played by Alan Ritchson pulls together a crew — including Arnold Schwarzenegger — to recover Santa's stolen sack of presents.",
+      "why": "Dumb-fun holiday action-comedy for a night you want something loud and short. Not a prestige pick, but on-brand for 'light-ish with substance underneath' when the substance is just Schwarzenegger showing up.",
+      "sources": [
+        "https://www.tomsguide.com/entertainment/prime-video/new-on-prime-video-in-december-2026-all-the-new-movies-and-shows-to-stream-this-month",
+        "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-prime-video-december-2026/"
+      ]
+    },
+    {
+      "title": "Only Murders in the Building S6 — through Ep 2",
+      "platform": "Disney+ (Hulu hub)",
+      "date": "Season premiere · Mon Dec 8",
+      "format": "series",
+      "runtime": "~37 min episodes",
       "match": "strong",
       "genres": [
         "comedy",
@@ -94,315 +339,78 @@
         "whodunit"
       ],
       "about": "Charles, Oliver and Mabel take their podcast to London, where they have to solve a murder without the benefit of knowing every neighbor.",
-      "why": "The trio can barely agree on how to investigate a case. That leaves plenty of room for the kind of ensemble bickering you liked in The Afterparty. Both opening episodes fit into 74 minutes.",
+      "why": "Same ensemble-bickering formula that worked in The Afterparty, now on unfamiliar turf. Two episodes land you in the mystery without a commitment.",
       "sources": [
         "https://www.justwatch.com/us/tv-show/only-murders-in-the-building/season-6",
         "https://www.rottentomatoes.com/tv/only_murders_in_the_building/s06"
       ]
     },
     {
-      "title": "Bad Monkey S2 — Through episode 2",
-      "platform": "Apple TV+",
-      "date": "Latest release · Dec 9",
-      "format": "series",
-      "runtime": "2 × ~50 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "mystery",
-        "thriller"
-      ],
-      "tags": [
-        "carl-hiaasen",
-        "florida",
-        "deadpan"
-      ],
-      "about": "After a Florida fixer is killed, Andrew Yancy gets a new partner. She’s a forensic accountant who likes to follow the rules.",
-      "why": "Vince Vaughn has someone to argue with while the clues pile up. A good follow-up to the crooked deals and quick comebacks in The Gentlemen.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/bad-monkey/season-2",
-        "https://www.apple.com/tv-pr/originals/bad-monkey/"
-      ]
-    },
-    {
-      "title": "Memento (2000)",
-      "platform": "Amazon Prime Video",
-      "date": "Prime catalog · Dec 9",
-      "format": "movie",
-      "runtime": "113 min",
-      "match": "strong",
-      "genres": [
-        "mystery",
-        "thriller"
-      ],
-      "tags": [
-        "christopher-nolan",
-        "nonlinear",
-        "memory"
-      ],
-      "about": "Leonard has to rely on photos, notes and tattoos to investigate his wife’s murder because he can’t form new memories.",
-      "why": "Watch how much the meaning of a photograph changes when you learn who took it. This one rewards an uninterrupted movie night.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/memento",
-        "https://www.rottentomatoes.com/m/memento"
-      ]
-    },
-    {
-      "title": "Where's Wanda? S2",
-      "platform": "Apple TV+",
-      "date": "Season complete · Dec 9",
-      "format": "series",
-      "runtime": "8 × ~40 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "mystery",
-        "thriller"
-      ],
-      "tags": [
-        "german",
-        "dark-humor",
-        "family"
-      ],
-      "about": "When Wanda is found standing over a body, the Klatts decide to clear their daughter’s name themselves.",
-      "why": "A family of amateur detectives with terrible judgment gives the suburban mystery a darkly comic streak. Two episodes fit into about 80 minutes.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/wheres-wanda/season-2",
-        "https://www.apple.com/tv-pr/originals/wheres-wanda/"
-      ]
-    },
-    {
-      "title": "Under the Shadow (2016)",
-      "platform": "Netflix",
-      "date": "Netflix catalog · Dec 8",
-      "format": "movie",
-      "runtime": "84 min",
-      "match": "strong",
-      "genres": [
-        "horror",
-        "thriller",
-        "drama"
-      ],
-      "tags": [
-        "supernatural",
-        "folklore",
-        "haunted-house"
-      ],
-      "about": "In wartime Tehran, a mother and daughter begin to suspect that something came into their apartment building with an unexploded missile.",
-      "why": "The building gets emptier as the threat closes in. A compact supernatural mystery for a night when you want real scares. It leaves Netflix on Jan 6.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/under-the-shadow-2016",
-        "https://www.rottentomatoes.com/m/under_the_shadow"
-      ]
-    },
-    {
       "title": "Percy Jackson and the Olympians S3",
       "platform": "Disney+ (Hulu hub)",
-      "date": "Season complete · Dec 11",
+      "date": "Season complete · Fri Dec 11",
       "format": "series",
-      "runtime": "8 × ~44 min",
+      "runtime": "8 × ~45 min",
       "match": "try",
       "genres": [
         "fantasy",
         "adventure"
       ],
       "tags": [
-        "greek-mythology",
         "book-adaptation",
-        "quest"
+        "mythology",
+        "family-friendly"
       ],
-      "about": "Percy and his friends join the search for the missing goddess Artemis as a prophecy puts the rescue party in danger.",
-      "why": "Greek gods with family problems should sound familiar after Kaos. The tone here is younger and the adventure comes first.",
+      "about": "Percy and his friends take on a new quest drawn from the next book in Rick Riordan's series.",
+      "why": "Fantasy with light tone and mythology throughout — adjacent to Good Omens's register but aimed younger. Try the first episode; the ratings scale gets wobbly past that if it reads too YA.",
       "sources": [
         "https://www.justwatch.com/us/tv-show/percy-jackson-and-the-olympians/season-3",
-        "https://www.rottentomatoes.com/tv/percy_jackson_and_the_olympians/s03"
+        "https://press.hulu.com/schedule/december-2026/"
       ]
     },
     {
-      "title": "Proxies",
-      "platform": "Netflix",
-      "date": "Film premiere · Dec 11",
-      "format": "movie",
-      "runtime": "126 min",
-      "match": "try",
-      "genres": [
-        "thriller",
-        "mystery",
-        "drama"
-      ],
-      "tags": [
-        "christmas-eve",
-        "confession"
-      ],
-      "about": "A man walks into a police station on Christmas Eve and confesses to murder. Even the number of victims is up for debate.",
-      "why": "A confession should make a detective’s life easier. The fun here is figuring out what the suspect stands to gain by talking.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/proxies",
-        "https://about.netflix.com/en/news/netflix-drops-the-trailer-and-new-images-for-this-christmas-thriller-proxies"
-      ]
-    },
-    {
-      "title": "Gambit (1966)",
-      "platform": "Amazon Prime Video",
-      "date": "Prime catalog · Dec 9",
-      "format": "movie",
-      "runtime": "109 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "mystery",
-        "crime"
-      ],
-      "tags": [
-        "heist",
-        "michael-caine",
-        "shirley-maclaine"
-      ],
-      "about": "A thief hires a dancer for an elaborate heist because she looks uncannily like a wealthy man’s late wife.",
-      "why": "Michael Caine has planned every detail, including how Shirley MacLaine ought to behave. Watch what happens when she gets a say. It leaves Prime on Jan 1.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/gambit"
-      ]
-    },
-    {
-      "title": "The Terrors of Jordan Mendoza S1 — Through episode 9",
+      "title": "Bob's Burgers S3 — continue where you left off",
       "platform": "Disney+ (Hulu hub)",
-      "date": "Hulu update · Dec 9",
+      "date": "Catalog · in-progress through S3 Ep 5",
       "format": "series",
-      "runtime": "9 × ~11 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "horror",
-        "fantasy"
-      ],
-      "tags": [
-        "absurdist",
-        "nightmares",
-        "short-form"
-      ],
-      "about": "Jordan Mendoza tries to talk his way out of nightmares involving everything from a haunted hospital to a leprechaun.",
-      "why": "Try one before bed for eleven minutes of panic and deadpan jokes. The dream logic gets pretty strange, so start small.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-terrors-of-jordan-mendoza/season-1"
-      ]
-    },
-    {
-      "title": "Longlegs (2024)",
-      "platform": "Netflix",
-      "date": "Netflix catalog · Dec 10",
-      "format": "movie",
-      "runtime": "101 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "thriller",
-        "mystery"
-      ],
-      "tags": [
-        "occult",
-        "supernatural",
-        "serial-killer"
-      ],
-      "about": "An FBI agent spots a pattern in a series of family murders linked by letters written in code.",
-      "why": "A good choice for the creeping dread you liked in Barbarian. This one stays grim, so save it for a proper horror night.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/longlegs",
-        "https://www.rottentomatoes.com/m/longlegs"
-      ]
-    },
-    {
-      "title": "Nocturne S1 — Through episode 8",
-      "platform": "Apple TV+",
-      "date": "Latest release · Dec 11",
-      "format": "series",
-      "runtime": "8 × ~48 min",
-      "match": "try",
-      "genres": [
-        "thriller",
-        "mystery",
-        "drama"
-      ],
-      "tags": [
-        "small-town",
-        "ensemble",
-        "crime"
-      ],
-      "about": "A detective leaves Philadelphia for a quieter life in a small town. A serial killer follows him into it.",
-      "why": "Liev Schreiber, Zazie Beetz and Stephen Graham give the investigation some bite. Eight episodes are available if you want a longer mystery.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/nocturne/season-1",
-        "https://www.apple.com/tv-pr/originals/nocturne/"
-      ]
-    },
-    {
-      "title": "Permafrost",
-      "platform": "Netflix",
-      "date": "December 2026 release",
-      "format": "movie",
-      "runtime": "105 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "action",
-        "thriller"
-      ],
-      "tags": [
-        "swedish",
-        "odd-couple",
-        "buddy-cops"
-      ],
-      "about": "Two badly matched cops have to prevent a disaster at the Nobel Prize ceremony in Stockholm.",
-      "why": "For a lighter night in the vein of The Heat, with most of the comedy coming from two people who would rather work alone.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/permafrost-2026",
-        "https://www.netflix.com/title/81907559"
-      ]
-    },
-    {
-      "title": "Emily the Criminal (2022)",
-      "platform": "Amazon Prime Video",
-      "date": "Prime catalog · Dec 7",
-      "format": "movie",
-      "runtime": "97 min",
+      "runtime": "22-min episodes",
       "match": "strong",
       "genres": [
-        "thriller",
-        "crime",
-        "drama"
+        "comedy",
+        "animation"
       ],
       "tags": [
-        "aubrey-plaza",
-        "pressure-cooker"
+        "adult-animation",
+        "family-sitcom",
+        "catalog"
       ],
-      "about": "Buried in debt, Emily takes a job buying goods with stolen credit cards and finds she has a knack for it.",
-      "why": "Aubrey Plaza plays the whole thing straight. Each small success makes the next decision more dangerous, and the tension fits into 97 minutes.",
+      "about": "The Belchers keep the burger restaurant running while the kids chase one bad idea after another.",
+      "why": "You're five episodes into season 3 and rating it four stars. Nothing new to catch up on this week beyond last week's holiday short — keep going when you want a quick half-hour.",
       "sources": [
-        "https://www.justwatch.com/us/movie/emily-the-criminal",
-        "https://www.rottentomatoes.com/m/emily_the_criminal"
+        "https://www.justwatch.com/us/tv-show/bobs-burgers"
       ]
     },
     {
-      "title": "Dead Ringers (1988)",
-      "platform": "Amazon Prime Video",
-      "date": "Prime catalog · Dec 7",
-      "format": "movie",
-      "runtime": "116 min",
+      "title": "Blue Miburo S2",
+      "platform": "Crunchyroll",
+      "date": "Season premiere · Sat Dec 20",
+      "format": "anime",
+      "runtime": "~24 min episodes",
       "match": "try",
       "genres": [
-        "horror",
-        "thriller",
+        "action",
+        "historical",
         "drama"
       ],
       "tags": [
-        "david-cronenberg",
-        "body-horror",
-        "twins"
+        "samurai",
+        "manga-adaptation",
+        "shinsengumi"
       ],
-      "about": "Twin doctors who have spent their lives trading places begin to lose their grip on their separate identities.",
-      "why": "Jeremy Irons makes it possible to tell the brothers apart by posture alone. A disturbing slow burn for an evening when you want something darker.",
+      "about": "A teenager joins the Shinsengumi in the dying days of the Edo era, trying to prove himself in a brotherhood of swordsmen he barely understands.",
+      "why": "Weekly anime premiering Saturday — the historical-samurai lane you haven't tried yet. Manga-adaptation signal is there.",
       "sources": [
-        "https://www.justwatch.com/us/movie/dead-ringers"
+        "https://www.animenewsnetwork.com/news/2025-12-16/crunchyroll-announces-release-schedule-for-winter-2026-season/.232156"
       ]
     }
   ],
@@ -423,8 +431,8 @@
         "british-humor",
         "music"
       ],
-      "about": "An eccentric lottery winner invites his favorite folk duo to play a private show on an island. The two musicians have a history he hasn’t quite accounted for.",
-      "why": "A lovely choice for dry British humor, particularly when the fan knows the songs better than the band. Rotten Tomatoes gives it 97% across 145 reviews.",
+      "about": "An eccentric lottery winner invites his favorite folk duo to play a private show on an island. The two musicians have a history he hasn't quite accounted for.",
+      "why": "A lovely choice for dry British humor, particularly when the fan knows the songs better than the band. Rotten Tomatoes has it at 97% from 145 critics.",
       "sources": [
         "https://www.justwatch.com/us/movie/the-ballad-of-wallis-island",
         "https://www.rottentomatoes.com/m/the_ballad_of_wallis_island",
@@ -432,51 +440,51 @@
       ]
     },
     {
-      "title": "Phony S1",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Season complete · Dec 1",
-      "format": "series",
-      "runtime": "8 × ~29 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "mystery",
-        "drama"
-      ],
-      "tags": [
-        "critics-pick",
-        "dark-humor",
-        "identity"
-      ],
-      "about": "A teenager starts to suspect that the woman everyone else recognizes as his mother might be an impostor.",
-      "why": "A familiar face suddenly feels alien. The half-hour format makes it easy to try the first chapter of this dark comedy. Rotten Tomatoes gives it 95% across 19 reviews.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/phony/season-1",
-        "https://www.rottentomatoes.com/tv/phony/s01"
-      ]
-    },
-    {
-      "title": "The Lowdown S2",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Full season · November 2026",
-      "format": "series",
+      "title": "Neagley S1",
+      "platform": "Amazon Prime Video",
+      "date": "Season complete · 2026",
+      "format": "series · spin-off",
       "runtime": "8 × ~50 min",
       "match": "strong",
       "genres": [
-        "comedy",
-        "mystery",
+        "thriller",
+        "crime",
+        "action"
+      ],
+      "tags": [
+        "critics-pick",
+        "spin-off",
+        "lone-detective"
+      ],
+      "about": "Maria Sten's Frances Neagley steps out of the Reacher ensemble and takes on her own case.",
+      "why": "A Reacher spin-off that reviewed better than expected — Rotten Tomatoes has it at 94%. Procedural beats with the same muscle as Slow Horses' operators.",
+      "sources": [
+        "https://editorial.rottentomatoes.com/guide/best-new-tv-series-shows/",
+        "https://www.justwatch.com/us/tv-show/neagley"
+      ]
+    },
+    {
+      "title": "The Vampire Lestat S1",
+      "platform": "Netflix",
+      "date": "Season available · 2026",
+      "format": "series",
+      "runtime": "~10 episodes",
+      "match": "try",
+      "genres": [
+        "fantasy",
+        "horror",
         "drama"
       ],
       "tags": [
         "critics-pick",
-        "ethan-hawke",
-        "journalism"
+        "supernatural",
+        "book-adaptation"
       ],
-      "about": "Tulsa bookseller and dogged local reporter Lee Raybon keeps going after stories that put him at odds with the people he has to see every day.",
-      "why": "Ethan Hawke makes a gloriously messy investigator. The second season has 16 positive reviews out of 16 on Rotten Tomatoes.",
+      "about": "Anne Rice's second Vampire Chronicles novel adapted: Lestat's own version of how he became one of the oldest vampires walking.",
+      "why": "Supernatural mythology is one of your signals, and this one's at 96% on Rotten Tomatoes. Verify it's on Netflix before committing — some Anne Rice titles moved around this year.",
       "sources": [
-        "https://www.justwatch.com/us/tv-show/the-sensitive-kind/season-2",
-        "https://www.rottentomatoes.com/tv/the_lowdown_2025/s02"
+        "https://editorial.rottentomatoes.com/guide/best-new-tv-series-shows/",
+        "https://www.justwatch.com/us/tv-show/the-vampire-lestat"
       ]
     }
   ],
@@ -500,1661 +508,115 @@
         "multiverse"
       ],
       "about": "Jason and Daniela try to build a home in a world that almost feels like theirs.",
-      "why": "The cleverest sci-fi question here is whether you could ever stop shopping for a better life.",
+      "why": "The cleverest sci-fi question here is whether you can live comfortably in a version of your life that's just a little off. Season 2 picks up after the first season's finale — book-adaptation and world-building signals both check.",
       "sources": [
-        "https://www.justwatch.com/us/tv-show/dark-matter-2024/season-2"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Carrie S1",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~52 min",
-      "match": "strong",
-      "genres": [
-        "horror",
-        "thriller",
-        "drama",
-        "sci-fi"
-      ],
-      "tags": [
-        "stephen-king",
-        "mike-flanagan",
-        "supernatural",
-        "book-adaptation"
-      ],
-      "about": "Carrie White starts public school just as she discovers she can move things with her mind.",
-      "why": "Mike Flanagan lets the everyday cruelty get under your skin before the supernatural horror kicks in.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/carrie/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Companion",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2025",
-      "format": "movie",
-      "runtime": "97 min",
-      "match": "strong",
-      "genres": [
-        "sci-fi",
-        "horror",
-        "thriller",
-        "comedy"
-      ],
-      "tags": [
-        "plot-twists",
-        "dark-humor",
-        "movie-night"
-      ],
-      "about": "Iris joins her boyfriend and his friends at a lake house where a weekend away goes spectacularly wrong.",
-      "why": "Go in cold for the pleasure of watching a nasty little sci-fi joke unfold.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/companion-2025"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Hokum",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2026",
-      "format": "movie",
-      "runtime": "108 min",
-      "match": "strong",
-      "genres": [
-        "horror",
-        "mystery",
-        "thriller"
-      ],
-      "tags": [
-        "supernatural",
-        "folk-horror",
-        "adam-scott",
-        "movie-night"
-      ],
-      "about": "A horror novelist visits his parents’ honeymoon hotel in Ireland and hears a disturbing story about their suite.",
-      "why": "Adam Scott’s dry delivery makes him great company when the ghost story gets unnerving.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/hokum-2026"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Diplomat S4",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~52 min",
-      "match": "strong",
-      "genres": [
-        "drama",
-        "thriller"
-      ],
-      "tags": [
-        "witty-banter",
-        "ensemble",
-        "political-thriller"
-      ],
-      "about": "Ambassador Kate Wyler faces a fresh diplomatic crisis with her husband wielding more power than ever.",
-      "why": "Half the fun is figuring out whether the Wylers are negotiating a treaty or a marriage.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-diplomat/season-4"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Taskmaster S22",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "10 × ~45 min",
-      "match": "strong",
-      "genres": [
-        "comedy"
-      ],
-      "tags": [
-        "dry-british-humor",
-        "richard-ayoade",
-        "matt-lucas",
-        "ensemble"
-      ],
-      "about": "Greg Davies judges comedians on their increasingly desperate solutions to Alex Horne’s ridiculous challenges.",
-      "why": "Richard Ayoade’s deadpan is especially well suited to the absurdity of it all.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/taskmaster/season-22"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Legend of Vox Machina S4",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "12 × ~26 min",
-      "match": "try",
-      "genres": [
-        "fantasy",
-        "animation",
-        "action",
-        "comedy",
-        "adventure"
-      ],
-      "tags": [
-        "supernatural",
-        "adult-animation",
-        "d-and-d",
-        "ensemble"
-      ],
-      "about": "An ancient threat interrupts the separate lives the members of Vox Machina have started building.",
-      "why": "The party can barely get through a serious fantasy quest without heckling each other.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/critical-role-the-legend-of-vox-machina/season-4"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Body S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~55 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "drama",
-        "thriller",
-        "mystery"
-      ],
-      "tags": [
-        "supernatural",
-        "lgbtq",
-        "catholic-school",
-        "2004-set"
-      ],
-      "about": "A Catholic school dance team’s Halloween initiation goes wrong, and the girls start reporting visions.",
-      "why": "The mix of queer teen drama and religious hysteria gives this supernatural mystery a sharp edge.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-body-2026/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Sew Torn",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2025",
-      "format": "movie",
-      "runtime": "100 min",
-      "match": "try",
-      "genres": [
-        "thriller",
-        "crime",
-        "comedy"
-      ],
-      "tags": [
-        "quirky",
-        "plot-twists",
-        "indie",
-        "choose-your-path"
-      ],
-      "about": "A traveling seamstress finds a botched drug deal and a briefcase of cash in the Swiss Alps.",
-      "why": "Try guessing how she’ll use her sewing kit as the story plays out each possible choice.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/sew-torn"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Baltimorons",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2025",
-      "format": "movie",
-      "runtime": "101 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "romance",
-        "drama"
-      ],
-      "tags": [
-        "jay-duplass",
-        "christmas-eve",
-        "indie",
-        "off-beat"
-      ],
-      "about": "A broken tooth brings a Baltimore man and his emergency dentist together on Christmas Eve.",
-      "why": "Save this one for a cozy night when awkward conversation sounds like a promising start to romance.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/the-baltimorons"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Heart Eyes",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2025",
-      "format": "movie",
-      "runtime": "97 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "comedy",
-        "romance"
-      ],
-      "tags": [
-        "slasher",
-        "rom-com",
-        "dark-humor",
-        "olivia-holt"
-      ],
-      "about": "A killer who targets couples mistakes a pair of coworkers for Valentine’s Day sweethearts.",
-      "why": "The running joke is how neatly the rules of a rom-com fit a slasher.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/heart-eyes"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Carolina Caroline",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "movie",
-      "runtime": "107 min",
-      "match": "try",
-      "genres": [
-        "crime",
-        "thriller",
-        "romance",
-        "drama"
-      ],
-      "tags": [
-        "samara-weaving",
-        "kyle-gallner",
-        "lovers-on-the-run",
-        "movie-night"
-      ],
-      "about": "A Texan searching for her mother hits the road with a charming con man.",
-      "why": "Samara Weaving and Kyle Gallner give the escalating scams a reckless spark.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/carolina-caroline"
-      ],
-      "bench": true
-    },
-    {
-      "title": "iZombie S1",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2015",
-      "format": "series",
-      "runtime": "13 × ~42 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "crime",
-        "mystery",
-        "horror",
-        "drama"
-      ],
-      "tags": [
-        "supernatural",
-        "zombies",
-        "witty-banter",
-        "comic-adaptation"
-      ],
-      "about": "A newly undead doctor solves murders by eating brains at the morgue and borrowing the victims’ memories.",
-      "why": "The fun comes from watching Liv’s personality change with the menu.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/izombie/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Nice Guys",
-      "platform": "Apple TV+",
-      "date": "Catalog · 2016",
-      "format": "movie",
-      "runtime": "116 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "crime",
-        "action",
-        "mystery"
-      ],
-      "tags": [
-        "witty-banter",
-        "shane-black",
-        "ryan-gosling",
-        "russell-crowe"
-      ],
-      "about": "A hapless private eye and a hired bruiser hunt for a missing girl in disco-era Los Angeles.",
-      "why": "Ryan Gosling and Russell Crowe bicker with the glorious pettiness of the partners in The Heat.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/the-nice-guys"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Wolf of Snow Hollow",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2020",
-      "format": "movie",
-      "runtime": "85 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "comedy",
-        "mystery",
-        "thriller"
-      ],
-      "tags": [
-        "dark-humor",
-        "jim-cummings",
-        "werewolf",
-        "small-town"
-      ],
-      "about": "A Utah deputy tries to explain why grisly deaths keep coinciding with the full moon.",
-      "why": "The deputy’s insistence on a rational answer gets funnier as he loses his grip. It leaves Prime on Jan 1.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/the-wolf-of-snow-hollow"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Last Seen S1",
-      "platform": "Apple TV+",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "6 × ~50 min",
-      "match": "strong",
-      "genres": [
-        "thriller",
-        "mystery",
-        "crime",
-        "drama"
-      ],
-      "tags": [
-        "australian-crime",
-        "book-adaptation",
-        "character-driven"
-      ],
-      "about": "An emergency dispatcher takes a call that could reopen the case of his missing daughter.",
-      "why": "This novel adaptation gets plenty of suspense out of what someone can hear over a phone.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/last-seen/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Terminal List S2",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~55 min",
-      "match": "try",
-      "genres": [
-        "action",
-        "thriller",
-        "drama",
-        "mystery"
-      ],
-      "tags": [
-        "chris-pratt",
-        "book-adaptation",
-        "jack-carr"
-      ],
-      "about": "A covert assignment draws James Reece out of hiding and back into a world of shifting loyalties.",
-      "why": "Pick this Jack Carr adaptation for a serious conspiracy thriller with a personal stake.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-terminal-list/season-2"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Wayne S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2019",
-      "format": "series",
-      "runtime": "10 × ~33 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "action",
-        "drama"
-      ],
-      "tags": [
-        "dark-comedy",
-        "deadpool-writers",
-        "road-trip"
-      ],
-      "about": "Wayne and his crush take a dirt bike to Florida to recover his late father’s prized car.",
-      "why": "The sweet, awkward romance makes the bursts of pitch-black comedy land even harder.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/wayne/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Nobody Wants This S3",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "10 × ~28 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "romance"
-      ],
-      "tags": [
-        "kristen-bell",
-        "adam-brody",
-        "witty-banter",
-        "ensemble"
-      ],
-      "about": "An agnostic podcaster and a rabbi move in together with both families eager to weigh in.",
-      "why": "The siblings get some of the sharpest lines in this quick, chatty ensemble comedy.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/nobody-wants-this/season-3"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Lupin Part 4",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~45 min",
-      "match": "try",
-      "genres": [
-        "crime",
-        "thriller",
-        "mystery",
-        "action",
-        "drama"
-      ],
-      "tags": [
-        "omar-sy",
-        "heist",
-        "plot-twists",
-        "book-inspired"
-      ],
-      "about": "A copycat plans simultaneous Paris museum heists under the name of gentleman thief Assane Diop.",
-      "why": "Omar Sy makes it a pleasure to get fooled by a well-planned con.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/lupin/season-4"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Rooster Fighter S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "anime",
-      "runtime": "12 × ~24 min",
-      "match": "try",
-      "genres": [
-        "anime",
-        "action",
-        "comedy",
-        "sci-fi",
-        "animation"
-      ],
-      "tags": [
-        "supernatural",
-        "deadpan",
-        "absurdist",
-        "demons"
-      ],
-      "about": "A lone rooster named Keiji takes on the giant demons terrorizing Japan.",
-      "why": "The sheer seriousness of this bird’s quest makes the whole supernatural adventure funny.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/rooster-fighter/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Good Fortune",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2025",
-      "format": "movie",
-      "runtime": "97 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "fantasy"
-      ],
-      "tags": [
-        "aziz-ansari",
-        "keanu-reeves",
-        "seth-rogen",
-        "supernatural"
-      ],
-      "about": "A well-meaning angel gives a struggling gig worker a taste of a tech millionaire’s life.",
-      "why": "Keanu Reeves brings a lovely deadpan touch to the kind of celestial meddling that drives Good Omens.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/good-fortune-2025"
-      ],
-      "bench": true
-    },
-    {
-      "title": "VisionQuest S1",
-      "platform": "Disney+",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~54 min",
-      "match": "try",
-      "genres": [
-        "sci-fi",
-        "action",
-        "mystery",
-        "thriller"
-      ],
-      "tags": [
-        "marvel",
-        "paul-bettany",
-        "james-spader",
-        "ai"
-      ],
-      "about": "Vision goes on the run with Tommy while rival artificial intelligences argue inside his head.",
-      "why": "The comic squabbling gives a very human voice to a sci-fi puzzle about identity.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/visionquest-1/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Below S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "6 × ~40 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "thriller",
-        "mystery",
-        "drama"
-      ],
-      "tags": [
-        "creature-feature",
-        "josh-hartnett",
-        "mackenzie-davis"
-      ],
-      "about": "A Newfoundland fisherman tries to protect his town from something enormous lurking offshore.",
-      "why": "The isolation of a small fishing community makes the creature scares feel personal.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/below-2026/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "What We Do in the Shadows S1",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2019",
-      "format": "series",
-      "runtime": "10 × ~24 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "horror",
-        "fantasy"
-      ],
-      "tags": [
-        "supernatural",
-        "vampires",
-        "mockumentary",
-        "matt-berry"
-      ],
-      "about": "A documentary crew follows vampire roommates and their long-suffering human assistant around Staten Island.",
-      "why": "Even a house meeting turns into a viciously funny clash of ancient grudges.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/what-we-do-in-the-shadows/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Dandadan S1",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2024",
-      "format": "anime",
-      "runtime": "12 × ~24 min",
-      "match": "strong",
-      "genres": [
-        "anime",
-        "comedy",
-        "sci-fi",
-        "horror",
-        "action",
-        "animation"
-      ],
-      "tags": [
-        "supernatural",
-        "aliens",
-        "yokai",
-        "science-saru"
-      ],
-      "about": "Classmates who disagree about ghosts and aliens dare each other to investigate their favorite paranormal theories.",
-      "why": "The awkward chemistry between the leads holds together a wild mix of folklore and sci-fi comedy.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/dan-da-dan/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Daemons of the Shadow Realm S1",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2026",
-      "format": "anime",
-      "runtime": "24 × ~23 min",
-      "match": "try",
-      "genres": [
-        "anime",
-        "fantasy",
-        "action",
-        "adventure",
-        "mystery",
-        "animation"
-      ],
-      "tags": [
-        "supernatural",
-        "mythology",
-        "hiromu-arakawa",
-        "bones"
-      ],
-      "about": "An attack on Yuru’s mountain village leaves him questioning everything he knows about his twin sister.",
-      "why": "A family mystery gives you a reason to dig into the elaborate rules of this spirit world.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/daemons-of-the-shadow-realm/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Wake Up Dead Man: A Knives Out Mystery",
-      "platform": "Netflix",
-      "date": "Catalog · 2025",
-      "format": "movie",
-      "runtime": "145 min",
-      "match": "strong",
-      "genres": [
-        "mystery",
-        "comedy",
-        "crime",
-        "thriller"
-      ],
-      "tags": [
-        "rian-johnson",
-        "daniel-craig",
-        "whodunit",
-        "ensemble"
-      ],
-      "about": "Benoit Blanc investigates a seemingly impossible death in a tight-knit parish.",
-      "why": "The pleasure is in catching tiny contradictions as this ensemble of parishioners tells its story.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/wake-up-dead-man-a-knives-out-mystery"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Fall of the House of Usher S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2023",
-      "format": "series",
-      "runtime": "8 × ~62 min",
-      "match": "strong",
-      "genres": [
-        "horror",
-        "drama",
-        "thriller",
-        "mystery"
-      ],
-      "tags": [
-        "mike-flanagan",
-        "edgar-allan-poe",
-        "supernatural"
-      ],
-      "about": "A pharmaceutical dynasty faces a string of uncanny deaths among its heirs.",
-      "why": "Spotting how Mike Flanagan works Poe’s stories into a vicious family satire is half the fun.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-fall-of-the-house-of-usher/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Derry Girls S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2018",
-      "format": "series",
-      "runtime": "6 × ~25 min",
-      "match": "strong",
-      "genres": [
-        "comedy"
-      ],
-      "tags": [
-        "sarcastic-banter",
-        "irish-humor",
-        "ensemble",
-        "lgbtq"
-      ],
-      "about": "Erin and her friends navigate Catholic school, crushes and family chaos in Northern Ireland during the Troubles.",
-      "why": "Listen for the insults flying around the kitchen table almost too fast to catch.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/derry-girls/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Arcane S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2021",
-      "format": "series",
-      "runtime": "9 × ~41 min",
-      "match": "strong",
-      "genres": [
-        "animation",
-        "fantasy",
-        "sci-fi",
-        "action",
-        "drama"
-      ],
-      "tags": [
-        "world-building",
-        "fortiche",
-        "steampunk"
-      ],
-      "about": "A risky job draws sisters Vi and Powder into a growing conflict between a wealthy city and its underworld.",
-      "why": "The cities feel lived in, and every new invention changes the balance of power.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/arcane/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Hit Man",
-      "platform": "Netflix",
-      "date": "Catalog · 2024",
-      "format": "movie",
-      "runtime": "115 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "crime",
-        "romance",
-        "thriller"
-      ],
-      "tags": [
-        "glen-powell",
-        "richard-linklater",
-        "disguises",
-        "movie-night"
-      ],
-      "about": "A professor who poses as a hit man for police stings falls for a prospective client.",
-      "why": "Glen Powell trying on different versions of a professional killer is a wonderfully dark running gag.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/hit-man"
-      ],
-      "bench": true
-    },
-    {
-      "title": "FROM S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2022",
-      "format": "series",
-      "runtime": "10 × ~50 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "sci-fi",
-        "mystery",
-        "fantasy",
-        "thriller"
-      ],
-      "tags": [
-        "supernatural",
-        "mystery-box",
-        "world-building",
-        "harold-perrineau"
-      ],
-      "about": "A family drives into a town where every road loops back and strangers come knocking after dark.",
-      "why": "If you like piecing together a strange world’s rules, pay attention to what happens at sunset.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/from/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Gentlemen S2",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~55 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "crime",
-        "action",
-        "drama"
-      ],
-      "tags": [
-        "guy-ritchie",
-        "dry-british-humor",
-        "witty-banter"
-      ],
-      "about": "Eddie and Susie take their cannabis business to Italy as Bobby’s decisions grow harder to explain.",
-      "why": "The drier the British manners, the funnier the criminal negotiations get.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-gentlemen/season-2"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Neagley S1",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~49 min",
-      "match": "try",
-      "genres": [
-        "action",
-        "crime",
-        "mystery",
-        "thriller",
-        "drama"
-      ],
-      "tags": [
-        "reacher-spinoff",
-        "female-lead"
-      ],
-      "about": "Chicago investigator Frances Neagley looks into the suspicious death of a childhood friend.",
-      "why": "Try this for the satisfaction of seeing a methodical detective pull apart a tidy official story.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/neagley/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Mayday",
-      "platform": "Apple TV+",
-      "date": "Catalog · 2026",
-      "format": "movie",
-      "runtime": "110 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "action",
-        "adventure",
-        "spy",
-        "thriller"
-      ],
-      "tags": [
-        "ryan-reynolds",
-        "kenneth-branagh",
-        "80s-set",
-        "buddy-comedy"
-      ],
-      "about": "A downed American pilot and a weary former Soviet agent have to cross the USSR together.",
-      "why": "Ryan Reynolds and Kenneth Branagh turn Cold War mistrust into a bickering road comedy.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/mayday-2026"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Adults S2",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "8 × ~25 min",
-      "match": "strong",
-      "genres": [
-        "comedy"
-      ],
-      "tags": [
-        "ensemble",
-        "lgbtq",
-        "twenty-somethings",
-        "bedtime-friendly"
-      ],
-      "about": "Friends sharing a childhood home in Queens stumble through the practical details of becoming adults.",
-      "why": "Their habit of turning every private embarrassment into a group project makes for easy ensemble comedy.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/adults/season-2"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Chad Powers S2",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "6 × ~31 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "sports"
-      ],
-      "tags": [
-        "glen-powell",
-        "sports-comedy"
-      ],
-      "about": "A quarterback in disguise finds that playing well makes keeping his identity secret much harder.",
-      "why": "Glen Powell’s commitment to a terrible disguise is the draw if you’re up for broad comedy.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/chad-powers/season-2"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Aliens",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 1986",
-      "format": "movie",
-      "runtime": "137 min",
-      "match": "try",
-      "genres": [
-        "sci-fi",
-        "horror",
-        "action",
-        "thriller"
-      ],
-      "tags": [
-        "classic",
-        "sci-fi-horror",
-        "action-thriller"
-      ],
-      "about": "Ripley joins a rescue mission to a colony that has abruptly gone silent.",
-      "why": "The industrial sci-fi setting makes even an empty corridor feel dangerous.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/aliens"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Stavros Halkias: Uncle Stav",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "movie · stand-up special",
-      "runtime": "64 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "stand-up"
-      ],
-      "tags": [
-        "stand-up",
-        "one-and-done"
-      ],
-      "about": "Stavros Halkias wonders what kind of example he can possibly set as a new uncle.",
-      "why": "His hometown crowd gets the full force of his raunchy, self-deprecating humor.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/stavros-halkias-uncle-stav"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Sam Morril: Incorrect",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "movie · stand-up special",
-      "runtime": "47 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "stand-up"
-      ],
-      "tags": [
-        "stand-up",
-        "one-and-done",
-        "deadpan"
-      ],
-      "about": "Sam Morril finds material in a disastrous hookup and an unusually complicated rat problem.",
-      "why": "His deadpan delivery gives the darkest punchlines an extra beat to sneak up on you.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/sam-morril-incorrect"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Party Down S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2009",
-      "format": "series",
-      "runtime": "10 × ~28 min",
-      "match": "strong",
-      "genres": [
-        "comedy"
-      ],
-      "tags": [
-        "dry-ensemble-comedy",
-        "adam-scott"
-      ],
-      "about": "A crew of aspiring Hollywood stars pays the bills by catering other people’s celebrations.",
-      "why": "Adam Scott’s weary sarcasm gets a perfect workout among guests desperate to impress each other.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/party-down/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Hereditary",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2018",
-      "format": "movie",
-      "runtime": "128 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "mystery",
-        "thriller",
-        "drama"
-      ],
-      "tags": [
-        "ari-aster",
-        "supernatural",
-        "slow-burn",
-        "movie-night"
-      ],
-      "about": "After her mother dies, a miniature artist starts to uncover unsettling patterns in her family history.",
-      "why": "Keep an eye on the backgrounds as the supernatural dread builds.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/hereditary"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Substance",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2024",
-      "format": "movie",
-      "runtime": "141 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "sci-fi",
-        "drama",
-        "thriller"
-      ],
-      "tags": [
-        "body-horror",
-        "dark-satire",
-        "demi-moore",
-        "movie-night"
-      ],
-      "about": "A fading fitness celebrity tries a mysterious treatment that promises a younger version of herself.",
-      "why": "The satire is as vicious as the body horror is graphic, so plan your snacks accordingly.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/the-substance"
-      ],
-      "bench": true
-    },
-    {
-      "title": "My Sad Dead S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "series",
-      "runtime": "4 × ~50 min",
-      "match": "try",
-      "genres": [
-        "horror",
-        "drama",
-        "fantasy",
-        "mystery"
-      ],
-      "tags": [
-        "argentine-horror",
-        "supernatural",
-        "grief",
-        "limited-series"
-      ],
-      "about": "A retired doctor in Buenos Aires who can see the dead is drawn into her niece’s troubles.",
-      "why": "Mariana Enriquez’s ghost stories lend this family mystery a quiet, lingering dread.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/my-sad-dead/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Mononoke the Movie: Chapter III – The Curse of the Serpent",
-      "platform": "Netflix",
-      "date": "Catalog · 2026",
-      "format": "anime film",
-      "runtime": "88 min",
-      "match": "try",
-      "genres": [
-        "anime",
-        "horror",
-        "mystery",
-        "fantasy",
-        "thriller",
-        "animation"
-      ],
-      "tags": [
-        "supernatural",
-        "mythology",
-        "trilogy-finale",
-        "japanese"
-      ],
-      "about": "The Medicine Seller returns to Edo Castle to trace a curse through the women’s quarters.",
-      "why": "The haunting doubles as a detective story about the grudge that gave a spirit life.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/mononoke-the-movie-chapter-iii-the-curse-of-the-serpent"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Re:ZERO S4",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2026",
-      "format": "anime",
-      "runtime": "19 × ~28 min",
-      "match": "try",
-      "genres": [
-        "anime",
-        "fantasy",
-        "drama",
-        "thriller",
-        "mystery",
-        "adventure"
-      ],
-      "tags": [
-        "isekai",
-        "time-loop",
-        "supernatural",
-        "long-runner"
-      ],
-      "about": "Subaru and his companions set out for the mysterious Pleiades Watchtower in search of answers.",
-      "why": "The time loops make tiny details worth remembering as the fantasy world opens up.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/re-zero-starting-life-in-another-world/season-4"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Beast in Me S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2025",
-      "format": "series",
-      "runtime": "8 × ~49 min",
-      "match": "try",
-      "genres": [
-        "thriller",
-        "mystery",
-        "drama"
-      ],
-      "tags": [
-        "claire-danes",
-        "matthew-rhys",
-        "psychological-thriller",
-        "limited-series"
-      ],
-      "about": "A reclusive novelist grows curious about the charming real estate mogul who moves in next door.",
-      "why": "Claire Danes and Matthew Rhys make a neighborly conversation feel like a cross-examination.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-beast-in-me/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Jujutsu Kaisen S3",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2026",
-      "format": "anime",
-      "runtime": "12 × ~25 min",
-      "match": "try",
-      "genres": [
-        "anime",
-        "action",
-        "supernatural",
-        "shonen"
-      ],
-      "tags": [
-        "anime",
-        "supernatural",
-        "mappa"
-      ],
-      "about": "Yuji and his fellow sorcerers face a deadly competition fueled by curses across Japan.",
-      "why": "The supernatural battles reward paying close attention to the loopholes in each rule.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/jujutsu-kaisen/season-3"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Gachiakuta S1",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2025",
-      "format": "anime",
-      "runtime": "24 × ~24 min",
-      "match": "try",
-      "genres": [
-        "anime",
-        "action",
-        "fantasy",
-        "shonen"
-      ],
-      "tags": [
-        "anime",
-        "world-building",
-        "underdog",
-        "bones-studio"
-      ],
-      "about": "An outcast falls from a floating city into a world where discarded objects come alive.",
-      "why": "Hunting for the hidden potential in ordinary junk is a playful way to build a fantasy world.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/gachiakuta/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Catastrophe S1",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2015",
-      "format": "series",
-      "runtime": "6 × ~26 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "romance"
-      ],
-      "tags": [
-        "sharon-horgan",
-        "rob-delaney",
-        "dry-british-humor"
-      ],
-      "about": "A London fling leaves an Irish schoolteacher and an American visitor expecting a baby together.",
-      "why": "Sharon Horgan and Rob Delaney flirt by trading insults sharp enough to draw blood.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/catastrophe/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Psych S1",
-      "platform": "Amazon Prime Video",
-      "date": "Catalog · 2006–2007",
-      "format": "series",
-      "runtime": "15 × ~45 min",
-      "match": "try",
-      "genres": [
-        "comedy",
-        "crime",
-        "mystery"
-      ],
-      "tags": [
-        "james-roday-rodriguez",
-        "dule-hill",
-        "buddy-comedy",
-        "procedural"
-      ],
-      "about": "An observant amateur passes himself off as a psychic and ropes his best friend into solving crimes.",
-      "why": "Shawn and Gus can turn even a routine stakeout into a spectacularly petty argument.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/psych/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Kaiju No. 8 S1",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2024",
-      "format": "anime",
-      "runtime": "12 × ~23 min",
-      "match": "try",
-      "genres": [
-        "anime",
-        "sci-fi",
-        "action",
-        "comedy"
-      ],
-      "tags": [
-        "monster-transformation",
-        "underdog"
-      ],
-      "about": "Kafka dreams of defending Japan from giant monsters, then discovers he can turn into one.",
-      "why": "An adult hero with sore muscles and bills to pay brings a goofy charm to the giant battles.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/kaiju-no-8/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Odd Taxi S1",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2021",
-      "format": "anime",
-      "runtime": "13 × ~23 min",
-      "match": "strong",
-      "genres": [
-        "comedy",
-        "mystery",
-        "thriller"
-      ],
-      "tags": [
-        "deadpan",
-        "missing-person"
-      ],
-      "about": "A walrus who drives a taxi hears a few things from his passengers that might help explain a girl’s disappearance.",
-      "why": "The throwaway jokes do double duty as clues. Listen closely to what the passengers say to each other.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/odd-taxi/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Delicious in Dungeon S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2024",
-      "format": "anime",
-      "runtime": "24 × ~26 min",
-      "match": "strong",
-      "genres": [
-        "fantasy",
-        "comedy"
-      ],
-      "tags": [
-        "ensemble",
-        "cooking",
-        "world-building"
-      ],
-      "about": "A rescue party with an empty purse decides to make dinner out of the monsters it finds in a dungeon.",
-      "why": "A good way to follow Frieren. The party’s arguments over recipes tell you how the whole ecosystem works.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/delicious-in-dungeon/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Mob Psycho 100 S1",
-      "platform": "Crunchyroll",
-      "date": "Catalog · 2016",
-      "format": "anime",
-      "runtime": "12 × ~24 min",
-      "match": "strong",
-      "genres": [
-        "fantasy",
-        "comedy"
-      ],
-      "tags": [
-        "supernatural",
-        "deadpan",
-        "psychic"
-      ],
-      "about": "A self-proclaimed psychic farms out exorcisms to a quiet middle schooler who actually has powers.",
-      "why": "The kid can level a building and still worries about making friends. That’s the sort of deadpan imbalance that made One Punch Man fun.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/mob-psycho-100/season-1"
-      ],
-      "bench": true
-    },
-    {
-      "title": "PLUTO S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2023",
-      "format": "anime",
-      "runtime": "8 × ~62 min",
-      "match": "strong",
-      "genres": [
-        "sci-fi",
-        "mystery",
-        "thriller",
-        "drama"
-      ],
-      "tags": [
-        "robots",
-        "memory",
-        "investigation"
-      ],
-      "about": "A robot detective investigates a series of attacks on the world’s most advanced robots and finds his own name on the list.",
-      "why": "Try this for a mystery about who gets to grieve and what a machine can remember. One episode fills an hour.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/pluto/season-1",
-        "https://www.netflix.com/title/81281344"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Good Luck, Have Fun, Don't Die",
-      "platform": "Disney+ (Hulu hub)",
-      "date": "Catalog · 2026",
-      "format": "movie",
-      "runtime": "134 min",
-      "match": "strong",
-      "genres": [
-        "sci-fi",
-        "comedy",
-        "action"
-      ],
-      "tags": [
-        "time-travel",
-        "dark-humor",
-        "ensemble"
-      ],
-      "about": "A stranger in a diner claims he’s from the future. To save the world, he needs exactly the right combination of customers to go with him.",
-      "why": "Sam Rockwell has to sell an absurd story to a roomful of skeptics. Give this one a longer movie night.",
-      "sources": [
-        "https://www.justwatch.com/us/movie/good-luck-have-fun-dont-die",
-        "https://www.rottentomatoes.com/m/good_luck_have_fun_dont_die"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Blade Runner 2099 S1",
-      "platform": "Amazon Prime Video",
-      "date": "Full season · Nov 25, 2026",
-      "format": "series",
-      "runtime": "8 × ~57 min",
-      "match": "try",
-      "genres": [
-        "sci-fi",
-        "thriller",
-        "drama"
-      ],
-      "tags": [
-        "dystopia",
-        "replicants",
-        "world-building"
-      ],
-      "about": "A fugitive and a blade runner form an uneasy alliance in Los Angeles, fifty years after Blade Runner 2049.",
-      "why": "A choice for the densely imagined future cities you like in Foundation. Give the slower pace a trial run with one episode.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/blade-runner-2099/season-1",
-        "https://www.rottentomatoes.com/tv/blade_runner_2099/s01"
-      ],
-      "bench": true
-    },
-    {
-      "title": "The Lord of the Rings: The Rings of Power S3",
-      "platform": "Amazon Prime Video",
-      "date": "Season complete · Nov 25, 2026",
-      "format": "series",
-      "runtime": "8 × ~64 min",
-      "match": "try",
-      "genres": [
-        "fantasy",
-        "drama"
-      ],
-      "tags": [
-        "middle-earth",
-        "world-building"
-      ],
-      "about": "Sauron’s war with the elves spreads across Middle-earth, forcing old allies to decide who will come to one another’s aid.",
-      "why": "A full hour of scenery, politics and mythology per sitting. Start with the earlier seasons for the alliances to make sense.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/the-lord-of-the-rings-the-rings-of-power/season-3",
-        "https://www.rottentomatoes.com/tv/the_lord_of_the_rings_the_rings_of_power/s03"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Black Doves S2",
-      "platform": "Netflix",
-      "date": "Full season · Nov 5, 2026",
-      "format": "series",
-      "runtime": "6 × ~52 min",
-      "match": "strong",
-      "genres": [
-        "thriller",
-        "drama",
-        "mystery"
-      ],
-      "tags": [
-        "espionage",
-        "british-humor",
-        "friendship"
-      ],
-      "about": "A spy and her oldest friend try to keep their private loyalties intact while working in London’s intelligence underworld.",
-      "why": "The appeal is how naturally Ben Whishaw and Keira Knightley slip from tradecraft into gossip. A good fit for your taste in British spy stories.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/black-doves/season-2",
-        "https://www.rottentomatoes.com/tv/black_doves/s02"
-      ],
-      "bench": true
-    },
-    {
-      "title": "Eastbound & Down S1",
-      "platform": "Netflix",
-      "date": "Catalog · 2009",
-      "format": "series",
-      "runtime": "6 × ~28 min",
-      "match": "try",
-      "genres": [
-        "comedy"
-      ],
-      "tags": [
-        "dark-humor",
-        "danny-mcbride",
-        "30-min"
-      ],
-      "about": "A burned-out former major league pitcher moves back to his hometown and takes a job teaching gym at his old middle school.",
-      "why": "Kenny Powers believes his comeback is days away, and the people around him can’t bring themselves to disagree. The humor is cruder than your usual picks, but the first season is only six half-hour episodes.",
-      "sources": [
-        "https://www.justwatch.com/us/tv-show/eastbound-and-down/season-1",
-        "https://www.rottentomatoes.com/tv/eastbound_and_down"
-      ],
-      "bench": true
+        "https://www.justwatch.com/us/tv-show/dark-matter-2024"
+      ]
     }
   ],
   "upcoming_alerts": [
     {
-      "title": "Quiztopia",
-      "platform": "Netflix",
-      "date": "Thu Dec 17, 2026",
-      "note": "A quiz show determines who gets ahead in an alternate Japan. A dystopian thriller with an unsettlingly simple rule.",
-      "sources": [
-        "https://about.netflix.com/en/news/quiztopia-premieres-december-17-teaser-trailer-cast-unveiled",
-        "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
-        "https://www.justwatch.com/us/tv-show/quiztopia/season-1"
-      ]
-    },
-    {
-      "title": "Living the Dream",
-      "platform": "Netflix",
-      "date": "Fri Dec 18, 2026",
-      "note": "Two friends from London are stuck on the social media team of a save-the-planet food company. An eight-episode adult animated workplace comedy from the creator of Apple & Onion.",
-      "sources": [
-        "https://www.chortle.co.uk/video/2026/11/19/62094/trailer_for_netflix_animated_comedy_living_the_dream",
-        "https://whats-on-netflix.com/news/living-the-dream-netflix-trailer-release-date-first-looks",
-        "https://www.justwatch.com/us/tv-show/living-the-dream-2026/season-1"
-      ]
-    },
-    {
-      "title": "Ray Gunn",
-      "platform": "Netflix",
-      "date": "Fri Dec 18, 2026",
-      "note": "Brad Bird’s animated sci-fi noir puts Sam Rockwell on a case in a city shared by humans and aliens.",
-      "sources": [
-        "https://www.netflix.com/tudum/articles/ray-gunn-first-look",
-        "https://www.thewrap.com/creative-content/movies/ray-gunn-first-trailer-brad-bird-interview/",
-        "https://www.justwatch.com/us/movie/ray-gunn"
-      ]
-    },
-    {
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "platform": "Netflix",
-      "date": "Wed Dec 23, 2026",
-      "note": "Brad Pitt returns to 1970s Hollywood as the stuntman who gets called in for difficult favors. David Fincher directs. Once Upon a Time in... Hollywood is on Netflix now and is listed as leaving the same day.",
-      "sources": [
-        "https://www.netflix.com/tudum/articles/david-fincher-new-film-release-date",
-        "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
-        "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth",
-        "https://www.justwatch.com/us/movie/once-upon-a-time-in-hollywood"
-      ]
-    },
-    {
-      "title": "Disney Twisted-Wonderland: The Animation — Episode of Savanaclaw",
-      "platform": "Disney+",
-      "date": "Wed Dec 23, 2026",
-      "note": "A new arc at the magic academy inspired by Disney villains.",
-      "sources": [
-        "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
-        "https://www.crunchyroll.com/th/news/latest/2026/10/29/disney-twisted-wonderland-the-animation-season-2-episode-of-savanaclaw-anime-release-date-visual",
-        "https://www.justwatch.com/us/tv-show/disney-twisted-wonderland-the-animation/season-2"
-      ]
-    },
-    {
-      "title": "3 Body Problem S2",
-      "platform": "Netflix",
-      "date": "Thu Jan 14, 2027",
-      "note": "The novel adaptation returns with a long-range problem for humanity to solve.",
-      "sources": [
-        "https://media.netflix.com/en/only-on-netflix/81024821",
-        "https://www.tvline.com/2318962/3-body-problem-season-2-teaser-trailer-netflix/",
-        "https://www.justwatch.com/us/tv-show/3-body-problem/season-2"
-      ]
-    },
-    {
-      "title": "Blue Eye Samurai S2",
-      "platform": "Netflix",
-      "date": "Tue Jan 19, 2027",
-      "note": "Mizu’s quest for revenge continues. Save this one for a night of adult animation.",
-      "sources": [
-        "https://media.netflix.com/en/only-on-netflix/81144203",
-        "https://www.thewrap.com/creative-content/tv-shows/blue-eye-samurai-season-2-trailer-netflix/",
-        "https://www.justwatch.com/us/tv-show/blue-eye-samurai/season-2"
-      ]
-    },
-    {
-      "title": "Ahsoka S2",
-      "platform": "Disney+",
-      "date": "Wed Jan 20, 2027",
-      "note": "An intergalactic adventure with a heavy dose of mythology.",
-      "sources": [
-        "https://www.starwars.com/news/ahsoka-season-2",
-        "https://www.tvline.com/2237611/ahsoka-season-2-release-date-trailer-disney-plus/",
-        "https://www.justwatch.com/us/tv-show/ahsoka/season-2"
-      ]
-    },
-    {
-      "title": "Neuromancer",
+      "title": "Severance S3",
       "platform": "Apple TV+",
-      "date": "Fri Jan 22, 2027",
-      "note": "William Gibson’s cyberpunk novel comes to television. Put this one on the calendar for the world-building.",
+      "date": "Expected early 2027",
+      "note": "Production wrapped; Apple has set an early-2027 window and Adam Scott has teased a quicker turnaround than S2.",
       "sources": [
-        "https://www.apple.com/tv-pr/originals/neuromancer/",
-        "https://www.tvline.com/2223483/neuromancer-tv-series-release-date-teaser-trailer-apple/",
-        "https://www.justwatch.com/us/tv-show/neuromancer/season-1"
+        "https://9to5mac.com/2025/12/04/severance-season-3-just-got-a-big-release-timing-update/",
+        "https://tribune.com.pk/story/2590417/severance-season-3-confirmed-for-apple-tv-with-early-2027-release-expected"
       ]
     },
     {
-      "title": "Silo S4",
+      "title": "Silo S4 (final season)",
       "platform": "Apple TV+",
-      "date": "Fri Jul 9, 2027",
-      "note": "The fourth and final season of one of your five-star favorites.",
+      "date": "Summer 2027",
+      "note": "Apple confirmed the fourth and final season for summer 2027 — Silo-sized payoff to the loved S1–S2 arc.",
       "sources": [
-        "https://www.apple.com/tv-pr/news/2026/09/apple-tvs-global-hit-drama-silo-to-return-for-fourth-and-final-season-on-july-9-2027/",
-        "https://www.tvline.com/2251616/silo-season-4-release-date-teaser-trailer-apple-tv/",
-        "https://www.justwatch.com/us/tv-show/silo/season-4"
+        "https://macrumors.com/2026/07/28/apple-tv-silo-season-4-release-date",
+        "https://9to5mac.com/2026/09/04/silo-season-4-just-got-its-release-date-on-apple-tv-and-first-trailer/"
+      ]
+    },
+    {
+      "title": "Slow Horses S7 and S8",
+      "platform": "Apple TV+",
+      "date": "Renewed · S7 expected 2027",
+      "note": "S6 finale aired in autumn; Apple has renewed through S8, keeping the Slough House pipeline steady.",
+      "sources": [
+        "https://www.macobserver.com/news/slow-horses-season-6-finale-judgment-day/",
+        "https://www.apple.com/tv-pr/news/2026/06/apple-tv-unveils-first-look-at-season-six-of-emmy-and-bafta-award-winning-espionage-drama-slow-horses-starring-academy-award-winner-sir-gary-oldman/"
+      ]
+    },
+    {
+      "title": "Foundation S4",
+      "platform": "Apple TV+",
+      "date": "Production underway · 2027",
+      "note": "Renewed late 2025; production started early 2026 with new co-showrunners. No date yet.",
+      "sources": [
+        "https://www.apple.com/tv-pr/news/2025/09/apple-tv-renews-global-hit-epic-sci-fi-saga-foundation-for-season-four/",
+        "https://www.techradar.com/streaming/apple-tv-plus/foundation-season-4-hub"
+      ]
+    },
+    {
+      "title": "Black Mirror S8",
+      "platform": "Netflix",
+      "date": "Filming · 2027 release expected",
+      "note": "Renewed in January 2026 with Charlie Brooker back; production has begun, no firm date yet.",
+      "sources": [
+        "https://hypebeast.com/2026/1/netflix-renews-black-mirror-season-8-announcement",
+        "https://www.space.com/entertainment/space-movies-shows/black-mirror-season-8-announced-for-netflix-with-creator-charlie-brooker-back-at-the-helm"
       ]
     },
     {
       "title": "Pluribus S2",
       "platform": "Apple TV+",
-      "date": "Premiere date TBD",
-      "note": "You finished all of season 1 and rated it 5/5. Season 2 has been ordered.",
+      "date": "Renewed · 2027",
+      "note": "Vince Gilligan's dystopia renewed for a second season after S1's strong reception. No premiere date.",
       "sources": [
-        "https://www.apple.com/tv-pr/news/2025/10/apple-tv-debuts-trailer-for-vince-gilligans-highly-anticipated-drama-pluribus-starring-emmy-award-nominee-rhea-seehorn/",
-        "https://au.variety.com/2025/biz/global/vince-gilligan-sony-tv-overall-deal-renewal-28169/",
-        "https://www.tvinsider.com/1289167/pluribus-season-2-premiere-date-trailer-cast-plot/"
+        "https://www.justwatch.com/us/tv-show/pluribus"
+      ]
+    },
+    {
+      "title": "3 Body Problem S2",
+      "platform": "Netflix",
+      "date": "Expected 2027",
+      "note": "Second season in production; Netflix has not set a release window.",
+      "sources": [
+        "https://www.justwatch.com/us/tv-show/3-body-problem"
+      ]
+    },
+    {
+      "title": "Ahsoka S2",
+      "platform": "Disney+ (Hulu hub)",
+      "date": "Expected 2027",
+      "note": "Filming wrapped; Disney+ has teased an early-2027 return.",
+      "sources": [
+        "https://www.justwatch.com/us/tv-show/ahsoka"
+      ]
+    },
+    {
+      "title": "Blue Eye Samurai S2",
+      "platform": "Netflix",
+      "date": "Expected 2027",
+      "note": "Animation is slow; Netflix has confirmed it's still coming.",
+      "sources": [
+        "https://www.justwatch.com/us/tv-show/blue-eye-samurai"
+      ]
+    },
+    {
+      "title": "Neuromancer",
+      "platform": "Apple TV+",
+      "date": "Production · release TBD",
+      "note": "Apple's adaptation of William Gibson's foundational cyberpunk novel. One to flag given the Foundation / Silo book-adaptation pattern.",
+      "sources": [
+        "https://www.justwatch.com/us/tv-show/neuromancer"
+      ]
+    },
+    {
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "platform": "Netflix",
+      "date": "Expected 2027",
+      "note": "David Fincher directing Brad Pitt's return as the Once Upon a Time in Hollywood stunt-man. No firm date yet.",
+      "sources": [
+        "https://www.netflix.com/tudum/articles/further-mis-adventures-of-cliff-booth"
       ]
     }
   ]
